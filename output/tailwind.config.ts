@@ -48,6 +48,12 @@ const config: Config = {
         "gradient-cta":
           "linear-gradient(135deg, #14b8a6 0%, #0d9488 50%, #0f766e 100%)",
       },
+      opacity: {
+        "8": "0.08",
+        "12": "0.12",
+        "15": "0.15",
+        "18": "0.18",
+      },
       animation: {
         "float": "float 6s ease-in-out infinite",
         "glow-pulse": "glow-pulse 3s ease-in-out infinite",

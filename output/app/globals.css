@@ -51,7 +51,7 @@
   }
 
   .glass {
-    @apply bg-white/5 backdrop-blur-md border border-white/10;
+    @apply bg-white/5 backdrop-blur-md;
   }
 
   .glass-hover {

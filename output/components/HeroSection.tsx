@@ -95,7 +95,7 @@ export default function HeroSection() {
           </a>
           <a
             href="#features"
-            className="px-8 py-4 rounded-xl glass glass-hover text-white font-medium text-base transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/40 w-full sm:w-auto"
+            className="px-8 py-4 rounded-xl glass glass-hover border border-white/10 text-white font-medium text-base transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/40 w-full sm:w-auto"
           >
             機能を見る
           </a>

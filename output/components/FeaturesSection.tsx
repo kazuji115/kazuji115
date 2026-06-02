@@ -181,7 +181,7 @@ export default function FeaturesSection() {
                 className={`group flex-shrink-0 lg:flex-shrink text-left px-5 py-4 rounded-xl border transition-all duration-200 ${
                   active === i
                     ? "bg-mint-500/15 border-mint-500/40 glow-mint-sm"
-                    : "glass glass-hover border-white/8"
+                    : "glass glass-hover border border-white/10"
                 }`}
               >
                 <span className={`text-xs font-semibold tracking-wide ${active === i ? "text-mint-400" : "text-slate-500"}`}>
@@ -195,18 +195,18 @@ export default function FeaturesSection() {
           </div>
 
           {/* Panel */}
-          <div className="flex-1 min-w-0">
+          <div className="flex-1 min-w-0 relative">
             {features.map((f, i) => (
               <motion.div
                 key={f.id}
                 id={`feature-panel-${f.id}`}
                 role="tabpanel"
                 aria-labelledby={`feature-tab-${f.id}`}
-                hidden={active !== i}
+                aria-hidden={active !== i}
                 initial={{ opacity: 0, x: 20 }}
-                animate={active === i ? { opacity: 1, x: 0 } : { opacity: 0, x: 20 }}
+                animate={active === i ? { opacity: 1, x: 0, pointerEvents: "auto" } : { opacity: 0, x: 20, pointerEvents: "none" }}
                 transition={{ duration: 0.35, ease: "easeOut" }}
-                className="glass rounded-2xl border border-white/10 overflow-hidden"
+                className={`glass rounded-2xl border border-white/10 overflow-hidden ${active !== i ? "absolute inset-0" : "relative"}`}
               >
                 <div className="grid md:grid-cols-2">
                   {/* Text side */}

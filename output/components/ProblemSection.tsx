@@ -113,7 +113,7 @@ export default function ProblemSection() {
             <motion.article
               key={p.title}
               variants={cardVariants}
-              className="group glass glass-hover rounded-2xl p-7 flex flex-col gap-5 cursor-default"
+              className="group glass glass-hover rounded-2xl border border-white/10 p-7 flex flex-col gap-5 cursor-default"
             >
               {/* Icon */}
               <div className="w-12 h-12 rounded-xl bg-mint-500/15 border border-mint-500/25 flex items-center justify-center text-mint-400 group-hover:bg-mint-500/20 group-hover:border-mint-500/40 transition-all duration-300">

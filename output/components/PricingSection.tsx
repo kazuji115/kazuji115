@@ -147,7 +147,7 @@ export default function PricingSection() {
               className={`relative flex flex-col rounded-2xl border p-7 transition-all duration-300 ${
                 plan.highlight
                   ? "bg-mint-500/10 border-mint-500/50 glow-mint"
-                  : "glass border-white/10 hover:border-white/20"
+                  : "glass border border-white/10 hover:border-white/20"
               }`}
             >
               {/* Badge */}
